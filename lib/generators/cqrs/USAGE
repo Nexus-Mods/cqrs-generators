@@ -1,0 +1,9 @@
+Description:
+    Generates a new Query object, along with the QueryHandler
+
+Example:
+    rails generate cqrs:query GetUserById
+
+    This will create:
+        app/domain/queries/get_user_by_id.rb
+        app/domain/queries/get_user_by_id_handler.rb
