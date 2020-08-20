@@ -1,12 +1,11 @@
 Gem::Specification.new do |spec|
   spec.name          = "cqrs-generators"
-  spec.version       = "0.0.1"
+  spec.version       = "0.0.2"
   spec.authors       = ["Dean Lovett"]
   spec.email         = ["dean.lovett@nexusmods.com"]
 
   spec.summary       = %q{Simple generators for CQRS Commands and Queries.}
   spec.required_ruby_version = Gem::Requirement.new(">= 2.3.0")
-  spec.metadata["homepage_uri"] = spec.homepage
 
   # Specify which files should be added to the gem when it is released.
   # The `git ls-files -z` loads the files in the RubyGem that have been added into git.
